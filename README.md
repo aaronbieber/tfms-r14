@@ -113,3 +113,7 @@ Add `--dry-run` to check without changing anything. For failure alerts, put a we
 python3 -m venv .venv && .venv/bin/pip install solace-pubsubplus
 .venv/bin/python collect.py --max 20
 ```
+
+## License
+
+[MIT](LICENSE)
