@@ -1,0 +1,10 @@
+.env
+*.db
+*.db-*
+raw/
+data/
+__pycache__/
+.venv/
+*.log
+*.bak*
+notify-url
